@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ragas Evaluation Report - unknown</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    table { border-collapse: collapse; margin-top: 12px; }
+    td, th { border: 1px solid #ddd; padding: 8px; }
+    pre { background:#f6f6f6; padding:12px; overflow:auto }
+  </style>
+</head>
+<body>
+  <h1>Ragas Evaluation Report</h1>
+  <p><strong>Experiment:</strong> unknown</p>
+  <p><strong>Dataset:</strong> sample_invoice</p>
+  <p><strong>Scenario files:</strong> sample_invoice.json, sample_invoice_001.json, sample_invoice_002.json, sample_invoice_003.json</p>
+  <p><strong>Loaded samples:</strong> 6</p>
+  <p><strong>Dataset rows:</strong> 6</p>
+  <p><strong>Status:</strong> failed</p>
+  <p><strong>Error:</strong> Error code: 429 - {'error': {'message': 'You 
+exceeded your current quota, please check your plan and billing details. For 
+more information on this error, read the docs: 
+https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 
+'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}</p>
+
+  <h2>Metrics</h2>
+  <table>
+    <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+    <tbody>
+
+    </tbody>
+  </table>
+  <h2>Raw Output</h2>
+  <pre>Running evaluation: ragas/ragas_eval.py
+Dataset: sample_invoice
+Getting dataset: sample_invoice
+Evaluating scenario files:
+  - sample_invoice.json
+  - sample_invoice_001.json
+  - sample_invoice_002.json
+  - sample_invoice_003.json
+Loaded 6 sample(s) from C:\Users\admin\InvoiceGeneration\IAPTesting\ragas\scenarios
+✓ Loaded dataset with 6 rows
+Error running experiments: Error code: 429 - {'error': {'message': 'You 
+exceeded your current quota, please check your plan and billing details. For 
+more information on this error, read the docs: 
+https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 
+'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Error running evaluation: 1
+</pre>
+</body>
+</html>

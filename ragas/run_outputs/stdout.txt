@@ -1,0 +1,16 @@
+Running evaluation: ragas/ragas_eval.py
+Dataset: sample_invoice
+Getting dataset: sample_invoice
+Evaluating scenario files:
+  - sample_invoice.json
+  - sample_invoice_001.json
+  - sample_invoice_002.json
+  - sample_invoice_003.json
+Loaded 6 sample(s) from C:\Users\admin\InvoiceGeneration\IAPTesting\ragas\scenarios
+✓ Loaded dataset with 6 rows
+Error running experiments: Error code: 429 - {'error': {'message': 'You 
+exceeded your current quota, please check your plan and billing details. For 
+more information on this error, read the docs: 
+https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 
+'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Error running evaluation: 1

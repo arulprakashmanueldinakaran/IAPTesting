@@ -1,0 +1,20 @@
+# Minimal Ragas config for invoice extraction evaluation
+# Adapt model/retriever settings to your environment or OpenAI key.
+
+scenarios_dir: ragas/scenarios
+reports_dir: ragas/reports
+
+model:
+  provider: openai
+  # Use OPENAI_API_KEY environment variable or change to a local model provider
+  name: gpt-4o
+  temperature: 0.0
+
+# Evaluators are Python callables that accept (predicted, expected) and return a dict of metrics
+evaluators:
+  - path: ragas/evaluators/extractor_eval.py::evaluate
+
+# Runner options - keep simple for initial runs
+runner:
+  max_examples: 10
+  concurrency: 1

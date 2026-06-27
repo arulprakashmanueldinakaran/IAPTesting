@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sample-invoice-001",
+    "input": {
+      "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-001.pdf",
+      "file_format": "pdf",
+      "raw_text": "INVOICE\nInvoice ID: INV-001\nVendor: Nexus Tech\nPO Number: PO-101\nItem: Cloud Licenses\nQty: 10\nUnit Price: 500.00\nTotal: 5000.00\nCurrency: USD",
+      "metadata": {"source": "INV-001.pdf"}
+    },
+    "expected": {
+      "invoice_id": "INV-001",
+      "po_number": "PO-101",
+      "vendor_name": "Nexus Tech",
+      "invoice_total": "5000.00",
+      "line_items": []
+    }
+  },
+  {
+    "id": "sample-invoice-002",
+    "input": {
+      "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-004.pdf",
+      "file_format": "pdf",
+      "raw_text": "INVOICE\nInvoice ID: INV-004\nVendor: Nexus Tech\nPO Number: PO-104\nItem: Laptops\nQty: 15\nUnit Price: 1000.00\nTotal: 15000.00\nCurrency: USD",
+      "metadata": {"source": "INV-004.pdf"}
+    },
+    "expected": {
+      "invoice_id": "INV-004",
+      "po_number": "PO-104",
+      "vendor_name": "Nexus Tech",
+      "invoice_total": "15000.00",
+      "line_items": []
+    }
+  },
+  {
+    "id": "sample-invoice-003",
+    "input": {
+      "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-002.docx",
+      "file_format": "docx",
+      "raw_text": "INVOICE\nInvoice ID: INV-002\nVendor: Global Supplies\nPO Number: PO-102\nItem: Office Equipment\nQty: 5\nUnit Price: 800.00\nTotal: 4000.00\nCurrency: USD",
+      "metadata": {"source": "INV-002.docx"}
+    },
+    "expected": {
+      "invoice_id": "INV-002",
+      "po_number": "PO-102",
+      "vendor_name": "Global Supplies",
+      "invoice_total": "4000.00",
+      "line_items": []
+    }
+  }
+]

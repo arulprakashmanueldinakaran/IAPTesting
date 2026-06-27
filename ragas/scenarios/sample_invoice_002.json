@@ -1,0 +1,16 @@
+{
+  "id": "sample-invoice-002",
+  "input": {
+    "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-004.pdf",
+    "file_format": "pdf",
+    "raw_text": "INVOICE\nInvoice ID: INV-004\nVendor: Nexus Tech\nPO Number: PO-104\nItem: Laptops\nQty: 15\nUnit Price: 1000.00\nTotal: 15000.00\nCurrency: USD",
+    "metadata": {"source": "INV-004.pdf"}
+  },
+  "expected": {
+    "invoice_id": "INV-004",
+    "po_number": "PO-104",
+    "vendor_name": "Nexus Tech",
+    "invoice_total": "15000.00",
+    "line_items": []
+  }
+}

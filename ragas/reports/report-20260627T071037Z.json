@@ -1,0 +1,17 @@
+{
+  "experiment": "unknown",
+  "dataset": "sample_invoice",
+  "scenario_files": [
+    "sample_invoice.json",
+    "sample_invoice_001.json",
+    "sample_invoice_002.json",
+    "sample_invoice_003.json"
+  ],
+  "sample_count": 6,
+  "rows_loaded": 6,
+  "status": "failed",
+  "error_message": "Error code: 429 - {'error': {'message': 'You \nexceeded your current quota, please check your plan and billing details. For \nmore information on this error, read the docs: \nhttps://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': \n'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+  "metrics": {},
+  "generated_at": "2026-06-27T07:10:37.541348Z",
+  "raw_output": "Running evaluation: ragas/ragas_eval.py\nDataset: sample_invoice\nGetting dataset: sample_invoice\nEvaluating scenario files:\n  - sample_invoice.json\n  - sample_invoice_001.json\n  - sample_invoice_002.json\n  - sample_invoice_003.json\nLoaded 6 sample(s) from C:\\Users\\admin\\InvoiceGeneration\\IAPTesting\\ragas\\scenarios\n\u2713 Loaded dataset with 6 rows\nError running experiments: Error code: 429 - {'error': {'message': 'You \nexceeded your current quota, please check your plan and billing details. For \nmore information on this error, read the docs: \nhttps://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': \n'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}\nError running evaluation: 1\n"
+}

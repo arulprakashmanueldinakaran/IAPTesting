@@ -1,0 +1,16 @@
+{
+  "id": "sample-invoice-001",
+  "input": {
+    "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-001.pdf",
+    "file_format": "pdf",
+    "raw_text": "INVOICE\nInvoice ID: INV-001\nVendor: Nexus Tech\nPO Number: PO-101\nItem: Cloud Licenses\nQty: 10\nUnit Price: 500.00\nTotal: 5000.00\nCurrency: USD",
+    "metadata": {"source": "INV-001.pdf"}
+  },
+  "expected": {
+    "invoice_id": "INV-001",
+    "po_number": "PO-101",
+    "vendor_name": "Nexus Tech",
+    "invoice_total": "5000.00",
+    "line_items": []
+  }
+}

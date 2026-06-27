@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\ragas\cli.py", line 287, in run_experiments
+    experiment_result = await experiment_func.run_async(dataset, name=name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\ragas\ragas_eval.py", line 112, in run_async
+    rows.append(await self(sample))
+                ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\ragas\ragas_eval.py", line 91, in __call__
+    predicted = await self.extract_invoice(raw_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\ragas\ragas_eval.py", line 146, in extract_invoice
+    resp = await asyncio.to_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\python3129\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\python3129\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1251, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\ragas\cli.py", line 441, in evals
+    asyncio.run(
+  File "C:\python3129\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\python3129\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\python3129\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\admin\InvoiceGeneration\IAPTesting\.venv\Lib\site-packages\ragas\cli.py", line 291, in run_experiments
+    raise typer.Exit(1)
+click.exceptions.Exit: 1

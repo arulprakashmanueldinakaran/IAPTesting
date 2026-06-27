@@ -1,0 +1,16 @@
+{
+  "id": "sample-invoice-003",
+  "input": {
+    "file_path": "py_grp_5_Invoice_Processing_Agent/data/invoices/INV-002.docx",
+    "file_format": "docx",
+    "raw_text": "INVOICE\nInvoice ID: INV-002\nVendor: Global Supplies\nPO Number: PO-102\nItem: Office Equipment\nQty: 5\nUnit Price: 800.00\nTotal: 4000.00\nCurrency: USD",
+    "metadata": {"source": "INV-002.docx"}
+  },
+  "expected": {
+    "invoice_id": "INV-002",
+    "po_number": "PO-102",
+    "vendor_name": "Global Supplies",
+    "invoice_total": "4000.00",
+    "line_items": []
+  }
+}
